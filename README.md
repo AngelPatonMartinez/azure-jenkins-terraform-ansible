@@ -44,7 +44,7 @@ Este laboratorio está diseñado como prueba de concepto funcional sobre un úni
 <img width="698" height="202" alt="image" src="https://github.com/user-attachments/assets/73ac74ab-6356-4df8-8ebb-db7dd7ec1921" />
 
 ### 2. Recursos Aprovisionados en Azure (Terraform)
-<img width="2220" height="626" alt="image" src="https://github.com/user-attachments/assets/e16b08e0-0d1f-4a53-8851-0254524135c2" />
+<img width="1282" height="586" alt="image" src="https://github.com/user-attachments/assets/0bfc04ad-f65c-4f6a-b8a1-e3b70b4db276" />
 
 ### 3. Servicio Web Configurado (Ansible + Nginx)
-<img width="1282" height="586" alt="image" src="https://github.com/user-attachments/assets/e89469d1-1509-4948-81e0-55901514d208" />
+<img width="929" height="237" alt="image" src="https://github.com/user-attachments/assets/768083e1-15df-4221-b61a-3b19fdb2fa35" />
