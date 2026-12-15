@@ -1,0 +1,25 @@
+---
+- name: Configurar servidor web Nginx en Azure
+  hosts: all
+  become: true
+
+  tasks:
+    - name: 1. Actualizar caché de apt e instalar Nginx
+      ansible.builtin.apt:
+        name: nginx
+        state: present
+        update_cache: yes
+
+    - name: 2. Crear página web personalizada
+      ansible.builtin.copy:
+        dest: /var/www/html/index.html
+        content: |
+          <h1>Desplegado con GitHub + Jenkins + Terraform + Ansible en Azure</h1>
+          <p>Servidor configurado automaticamente.</p>
+        mode: '0644'
+
+    - name: 3. Asegurar que el servicio Nginx está arrancado y habilitado
+      ansible.builtin.service:
+        name: nginx
+        state: started
+        enabled: yes
