@@ -47,4 +47,4 @@ Este laboratorio está diseñado como prueba de concepto funcional sobre un úni
 <img width="2220" height="626" alt="image" src="https://github.com/user-attachments/assets/e16b08e0-0d1f-4a53-8851-0254524135c2" />
 
 ### 3. Servicio Web Configurado (Ansible + Nginx)
-<img width="929" height="237" alt="image" src="https://github.com/user-attachments/assets/ba55bf59-e60b-4840-878a-5d6c62596a95" />
+<img width="1282" height="586" alt="image" src="https://github.com/user-attachments/assets/e89469d1-1509-4948-81e0-55901514d208" />
