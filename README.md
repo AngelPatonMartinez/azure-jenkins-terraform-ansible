@@ -37,3 +37,14 @@ Este laboratorio está diseñado como prueba de concepto funcional sobre un úni
 * **Gestión de estado colaborativo:** Migrar el archivo `terraform.tfstate` local a un **Remote Backend** en Azure Blob Storage con **State Locking** nativo para evitar conflictos de concurrencia.
 * **Arquitectura Jenkins Híbrida:** Desacoplar el controlador de la ejecución mediante **agentes efímeros en contenedores** (Kubernetes / OpenShift) usando etiquetas (`label`) y *Shared Libraries* en Groovy.
 * **Estrategia Multi-rama:** Configurar un *Multibranch Pipeline* que ejecute `terraform plan` en cada *Pull Request* y reserve `terraform apply` exclusivamente para fusiones aprobadas en la rama `main`.
+
+## Evidencia de Despliegue
+
+### 1. Ejecución del Pipeline en Jenkins (CI/CD)
+<img width="698" height="202" alt="image" src="https://github.com/user-attachments/assets/73ac74ab-6356-4df8-8ebb-db7dd7ec1921" />
+
+### 2. Recursos Aprovisionados en Azure (Terraform)
+<img width="2220" height="626" alt="image" src="https://github.com/user-attachments/assets/e16b08e0-0d1f-4a53-8851-0254524135c2" />
+
+### 3. Servicio Web Configurado (Ansible + Nginx)
+<img width="929" height="237" alt="image" src="https://github.com/user-attachments/assets/ba55bf59-e60b-4840-878a-5d6c62596a95" />
